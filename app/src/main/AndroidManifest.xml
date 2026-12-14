@@ -25,7 +25,7 @@
         android:supportsRtl="true"
         android:largeHeap="true"
         android:theme="@style/AppTheme.SplashScreen"
-        android:usesCleartextTraffic="true">
+        android:usesCleartextTraffic="false">
 
         <!-- Declare that this session demo supports Android Auto. -->
         <meta-data
